@@ -1,0 +1,18 @@
+# Özel Veri Raporları - ASLA YÜKLENMEMELİ
+*.json
+
+# Python Önbellekleri
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sanal Ortamlar
+.venv/
+venv/
+env/
+
+# VS Code Ayarları
+.vscode/
+
+# Log Dosyaları
+*.log
